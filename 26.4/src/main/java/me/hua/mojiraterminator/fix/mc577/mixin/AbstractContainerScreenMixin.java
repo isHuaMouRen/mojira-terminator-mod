@@ -16,29 +16,23 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /*
-	MC-577
-	===
-	Mouse buttons block all inventory controls that are not default
-	===
-	The Bug:
-	If you change any controls to Button 1, 2, 3, etc., you won't be able to use them inside of the inventory.
-
+MC-577
+===
+Mouse buttons block all inventory controls that are not default
+===
+The Bug:
+If you change any controls to Button 1, 2, 3, etc., you won't be able to use them inside of the inventory.
 	Steps to Reproduce:
-		Rebind Attack/Destroy to any unused button.
-
+	Rebind Attack/Destroy to any unused button.
 	Rebind Drop Selected Item to the mouse button.
-
 	Try to use this button.
-		→ Check Mark It drops items as expected.
-
+	→ Check Mark It drops items as expected.
 	Open your inventory and try to use the button.
-		→ Cross Mark It won't drop any items.
-
+	→ Cross Mark It won't drop any items.
 	Note: Due to MC-91315, you can only use Drop Selected Items, Hotbar Slot #, and Open/Close Inventory to reproduce.
-
 	Code Analysis:
-		Code analysis by @unknown can be found in this comment.
-	*/
+	Code analysis by @unknown can be found in this comment.
+*/
 @Mixin(AbstractContainerScreen.class)
 public abstract class AbstractContainerScreenMixin {
 	@Shadow
