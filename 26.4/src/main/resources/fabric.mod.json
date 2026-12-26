@@ -21,7 +21,8 @@
 	},
 	"mixins": [
 		"mc14.mixins.json",
-		"mc577.mixins.json"
+		"mc577.mixins.json",
+		"mc957.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",

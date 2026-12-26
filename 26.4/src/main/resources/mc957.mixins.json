@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "me.hua.mojiraterminator.fix.mc957.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"PoweredRailBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
