@@ -7,9 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(AbstractMinecart.class)
-public abstract class AbstractMinecartMixin {
-	/*
+/*
 	MC-14
 	===
 	Minecarts that occupy the same space maintain their momentum
@@ -28,6 +26,8 @@ public abstract class AbstractMinecartMixin {
 	Expected Behavior:
 		Minecarts that occupy the same space would not maintain their momentum.
 	*/
+@Mixin(AbstractMinecart.class)
+public abstract class AbstractMinecartMixin {
 	@Inject(method = "pushOtherMinecart", at = @At("HEAD"), cancellable = true)
 	private void mojira$onlyRespondToClosingMinecartPairs(AbstractMinecart otherMinecart, double xa, double za, CallbackInfo callbackInfo) {
 		AbstractMinecart minecart = (AbstractMinecart) (Object) this;
