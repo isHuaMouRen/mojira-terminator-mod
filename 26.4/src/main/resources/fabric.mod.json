@@ -1,26 +1,26 @@
 {
 	"schemaVersion": 1,
-	"id": "multiversion-example",
+	"id": "mojira-terminator",
 	"version": "${version}",
-	"name": "Multiversion Example",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Mojira Terminator",
+	"description": "Fix known but long-unfixed bugs on Mojira.",
 	"authors": [
-		"Me!"
+		"HuaMouRen"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/mojira-terminator",
+		"sources": "https://github.com/isHuaMouRen/mojira-terminator-mod"
 	},
 	"license": "GPL-3.0",
-	"icon": "assets/multiversion-example/icon.png",
+	"icon": "assets/mojira-terminator/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.multiversion.MultiversionExample"
+			"me.hua.mojiraterminator.MojiraTerminator"
 		]
 	},
 	"mixins": [
-		"multiversion-example.mixins.json"
+		"mojira-terminator.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",

@@ -10,6 +10,6 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = 'multiversion-example'
+rootProject.name = 'mojira-terminator'
 
 include '26.4'
