@@ -1,0 +1,13 @@
+plugins {
+	id 'base'
+}
+
+def versionProjects = subprojects.collect { it.path }
+
+tasks.named('clean') {
+	dependsOn versionProjects.collect { "${it}:clean" }
+}
+
+tasks.named('build') {
+	dependsOn versionProjects.collect { "${it}:build" }
+}

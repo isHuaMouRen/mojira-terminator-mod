@@ -1,0 +1,53 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version_26_4}"
+	id 'maven-publish'
+}
+
+def projectName = rootProject.name
+
+group = rootProject.group
+version = "${version_26_4}+26.4"
+
+base {
+	archivesName = rootProject.name
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:26.4"
+	implementation "net.fabricmc:fabric-loader:${loader_version_26_4}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version_26_4}"
+}
+
+processResources {
+	def modVersion = project.version
+	inputs.property "version", modVersion
+
+	filesMatching("fabric.mod.json") {
+		expand "version": modVersion
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	from(rootProject.file("LICENSE.md")) {
+		rename { "LICENSE" }
+	}
+}
+
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			artifactId = rootProject.name
+			from components.java
+		}
+	}
+}
