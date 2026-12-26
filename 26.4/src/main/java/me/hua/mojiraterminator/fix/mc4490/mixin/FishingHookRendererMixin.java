@@ -14,16 +14,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 MC-4490
 ===
 Fishing line not attached to fishing rod in third person while crouching
-===
-The bug
-    The rod is not attached to the pole when you crouch in 3rd person.
-
-How to reproduce
-	Cast your fishing rod
-
-	Go 3rd person
-
-	Crouch and look at the rod
 */
 @Mixin(FishingHookRenderer.class)
 public abstract class FishingHookRendererMixin {

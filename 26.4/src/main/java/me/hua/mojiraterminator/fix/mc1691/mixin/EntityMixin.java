@@ -14,26 +14,6 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 MC-1691
 ===
 Sprinting / falling on thin blocks uses the block below for the particles
-===
-The bug
-    Sprinting / falling on thin blocks uses the block below for the particles. This affects:
-
-	Carpet
-
-	Lily pad
-
-	Redstone comparator
-
-	Redstone repeater
-
-	Snow layer (level 1-2)
-
-	Trapdoor (closed, bottom half)
-
-How to reproduce
-	Place snow (not snow blocks) one or twice on top of any block besides a snow block.
-
-	Run across it.
 */
 @Mixin(Entity.class)
 public abstract class EntityMixin {

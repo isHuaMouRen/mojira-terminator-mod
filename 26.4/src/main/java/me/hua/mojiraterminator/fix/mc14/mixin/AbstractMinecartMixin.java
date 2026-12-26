@@ -11,19 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 MC-14
 ===
 Minecarts that occupy the same space maintain their momentum
-===
-The Bug:
-   	Minecarts that occupy the same space maintain their momentum.
-	Steps to Reproduce:
-	Build the setup as shown in the provided attachment below.
-	Place around seven minecarts on the rail above the diamond block.
-	Break the emerald block and watch the minecarts closely.
-	Take note as to whether or not minecarts that occupy the same space maintain their momentum.
-Observed Behavior:
-	The minecarts maintain their momentum, although they are not being pushed by anything but themselves.
-	Expected Behavior:
-	Minecarts that occupy the same space would not maintain their momentum.
-	*/
+*/
 @Mixin(AbstractMinecart.class)
 public abstract class AbstractMinecartMixin {
 	@Inject(method = "pushOtherMinecart", at = @At("HEAD"), cancellable = true)
