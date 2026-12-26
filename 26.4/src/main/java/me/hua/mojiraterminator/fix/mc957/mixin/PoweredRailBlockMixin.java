@@ -22,13 +22,32 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 	===
 	Powered rails do not update when additional power sources are added or removed
 	===
-	The Bug:
-	Once power is added to or removed from a powered-rail network, only a
-	partially updated powered-rail chain may observe the change.
+	The bug
+		Powered rails do not update when additional power sources are added or removed.
 
-	Expected Behavior:
-	The whole connected powered-rail chain should consistently receive power
-	up to the vanilla eight-block propagation distance.
+	How to reproduce
+		Build the setup as shown in the attachment below (
+			setup.png
+			setup.png
+			11 Feb 2025, 03:08 AM
+		)
+
+		Place a redstone block on top of the diamond block
+
+		Take note of how many powered rails are activated
+
+		Place a redstone block on top of the emerald block
+
+		Once again, take note of how many powered rails are activated
+
+		Take note as to whether or not powered rails update when additional power sources are added or removed
+			→ Cross Mark Powered rails do not update when additional power sources are added or removed
+
+	Expected behavior
+		Powered rails would update when additional power sources are added or removed.
+
+	Code analysis
+		Code analysis by @unknown can be found in this comment.
 */
 @Mixin(PoweredRailBlock.class)
 public abstract class PoweredRailBlockMixin {
