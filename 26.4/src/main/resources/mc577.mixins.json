@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "me.hua.mojiraterminator.fix.mc577.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractContainerScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
