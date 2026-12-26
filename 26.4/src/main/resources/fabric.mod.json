@@ -20,7 +20,7 @@
 		]
 	},
 	"mixins": [
-		"mojira-terminator.mixins.json"
+		"mc14.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",

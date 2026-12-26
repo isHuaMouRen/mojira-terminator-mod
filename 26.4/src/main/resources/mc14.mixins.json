@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "me.hua.mojiraterminator.mixin",
+	"package": "me.hua.mojiraterminator.fix.mc14.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
 		"AbstractMinecartMixin"
