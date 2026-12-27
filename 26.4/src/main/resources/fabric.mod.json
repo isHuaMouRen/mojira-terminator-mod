@@ -17,6 +17,9 @@
 	"entrypoints": {
 		"main": [
 			"me.hua.mojiraterminator.MojiraTerminator"
+		],
+		"client": [
+			"me.hua.mojiraterminator.MojiraTerminatorClient"
 		]
 	},
 	"mixins": [

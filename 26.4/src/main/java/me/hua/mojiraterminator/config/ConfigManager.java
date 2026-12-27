@@ -24,6 +24,13 @@ public final class ConfigManager {
 	private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 	private static final Map<String, Boolean> DEFAULTS = new LinkedHashMap<>();
 	private static final Map<String, Boolean> FIXES = new LinkedHashMap<>();
+	private static final java.util.Set<String> BOTH_SIDE_FIXES = java.util.Set.of(
+		"mc14",
+		"mc957",
+		"mc1691",
+		"mc6311",
+		"mc6979"
+	);
 
 	static {
 		DEFAULTS.put("mc14", true);
@@ -87,6 +94,20 @@ public final class ConfigManager {
 		for (Map.Entry<String, Boolean> fix : FIXES.entrySet()) {
 			LOGGER.info("{}: {}", fix.getKey(), fix.getValue() ? "enabled" : "disabled");
 		}
+	}
+
+	public static java.util.Set<String> getBothSideFixes() {
+		return BOTH_SIDE_FIXES;
+	}
+
+	public static java.util.List<String> getEnabledFixes(java.util.Set<String> scope) {
+		java.util.List<String> enabled = new java.util.ArrayList<>();
+		for (String fixId : scope) {
+			if (isEnabled(fixId)) {
+				enabled.add(fixId);
+			}
+		}
+		return enabled;
 	}
 
 	private static void write(Path configFile) {
