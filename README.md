@@ -1,5 +1,9 @@
 # Mojira Terminator
 
+**English** | [简体中文](/README.zh.md)
+
+---
+
 This mod focuses on fixing long-standing, unresolved, or reopened issues from the Mojira bug tracker.
 
 ## Compatibility

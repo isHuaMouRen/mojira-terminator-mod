@@ -1,5 +1,9 @@
 # Mojira Terminator
 
+[View this project on Github](https://github.com/isHuaMouRen/mojira-terminator-mod)
+
+---
+
 This mod focuses on fixing long-standing, unresolved, or reopened issues from the Mojira bug tracker.
 
 ## Compatibility

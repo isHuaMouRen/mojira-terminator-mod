@@ -1,5 +1,9 @@
 # Mojira Terminator
 
+[English](/README.md) | **简体中文**
+
+---
+
 此模组致力于修复 Mojira 上存在许久但未被修复或重新打开的问题。
 
 ## 兼容性
