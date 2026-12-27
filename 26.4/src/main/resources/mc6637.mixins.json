@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "me.hua.mojiraterminator.fix.mc6637.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractContainerMenuMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
