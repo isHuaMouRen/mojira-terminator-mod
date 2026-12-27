@@ -11,7 +11,7 @@ public class MojiraTerminator implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("Hello Fabric world!");
+		//LOGGER.info("Hello Fabric world!");
 	}
 
 	public static Identifier id(String path) {
