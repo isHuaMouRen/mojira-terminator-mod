@@ -48,7 +48,7 @@ public final class MojiraTerminatorClient implements ClientModInitializer {
 				MojiraTerminator.LOGGER.warn("Server-client configuration mismatch: {}", mismatchText);
 				Minecraft.getInstance().gui.hud.getChat().addClientSystemMessage(Component.literal(
 					MojiraTerminator.CHAT_PREFIX
-						+ "§eConfiguration mismatch: "
+						+ "Configuration mismatch: "
 						+ mismatchText
 				));
 			}

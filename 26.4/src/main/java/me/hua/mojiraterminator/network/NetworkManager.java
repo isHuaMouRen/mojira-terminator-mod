@@ -76,10 +76,10 @@ public final class NetworkManager {
 	) {
 		List<String> parts = new ArrayList<>();
 		if (!serverEnabledClientDisabled.isEmpty()) {
-			parts.add("server enabled / client disabled: " + String.join(", ", serverEnabledClientDisabled));
+			parts.add("server enabled / client disabled: §e§l" + String.join(", ", serverEnabledClientDisabled));
 		}
 		if (!serverDisabledClientEnabled.isEmpty()) {
-			parts.add("server disabled / client enabled: " + String.join(", ", serverDisabledClientEnabled));
+			parts.add("server disabled / client enabled: §e§l" + String.join(", ", serverDisabledClientEnabled));
 		}
 		return String.join("; ", parts);
 	}
