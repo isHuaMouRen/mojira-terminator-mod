@@ -1,5 +1,6 @@
 package me.hua.mojiraterminator;
 
+import me.hua.mojiraterminator.config.ConfigManager;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
@@ -11,7 +12,8 @@ public class MojiraTerminator implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		//LOGGER.info("Hello Fabric world!");
+		ConfigManager.load();
+		ConfigManager.logFixStates();
 	}
 
 	public static Identifier id(String path) {

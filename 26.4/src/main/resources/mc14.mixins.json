@@ -2,6 +2,7 @@
 	"required": true,
 	"package": "me.hua.mojiraterminator.fix.mc14.mixin",
 	"compatibilityLevel": "JAVA_25",
+	"plugin": "me.hua.mojiraterminator.config.MixinConfigPlugin",
 	"mixins": [
 		"AbstractMinecartMixin"
 	],
